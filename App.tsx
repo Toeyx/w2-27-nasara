@@ -1,20 +1,25 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from "react";
+import { StyleSheet, Text, View, FlatList, SafeAreaView } from "react-native";
+import Post from "./components/Post";
+import postData from "./Post-data.json";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={{ paddingHorizontal: 20, gap: 10 }}>
+      <FlatList
+        data={postData}
+        keyExtractor={(item) => item.id.toString()}
+        renderItem={({ item }) => (
+          <Post
+            profileImageUrl={item.profileImageUrl}
+            username={item.username}
+            caption={item.caption}
+            posImageUrl={item.postImageUrl}
+          />
+        )}
+        contentContainerStyle={{ gap: 15 }}
+        showsVerticalScrollIndicator={false}
+      />
+    </SafeAreaView>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

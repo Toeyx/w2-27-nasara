@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "profileImageUrl": "https://picsum.photos/seed/user1/200/200",
+        "username": "coffee_addict",
+        "postImageUrl": "https://picsum.photos/seed/coffee/600/400",
+        "caption": "กาแฟยามเช้าคือพลังงานชีวิต ขาดไม่ได้จริงๆ ☕️☀️"
+    },
+    {
+        "id": 2,
+        "profileImageUrl": "https://picsum.photos/seed/user2/200/200",
+        "username": "dev_life_daily",
+        "postImageUrl": "https://picsum.photos/seed/coding/600/400",
+        "caption": "แก้บั๊กมา 3 ชั่วโมง สรุปคือลืมใส่ Semicolon... 😭💻 #ProgrammerLife"
+    },
+    {
+        "id": 3,
+        "profileImageUrl": "https://picsum.photos/seed/user3/200/200",
+        "username": "travel_with_me",
+        "postImageUrl": "https://picsum.photos/seed/mountain/600/400",
+        "caption": "หนีความวุ่นวายมาสูดอากาศบริสุทธิ์บนเขา สดชื่นมาก 🏔️🌲"
+    },
+    {
+        "id": 4,
+        "profileImageUrl": "https://picsum.photos/seed/user4/200/200",
+        "username": "pro_gamer_th",
+        "postImageUrl": "https://picsum.photos/seed/gaming/600/400",
+        "caption": "คืนนี้ยาวไป! ใครจะไต่แรงค์ทักมาได้เลย ขาด 1 คนครับ 🎮🔥"
+    },
+    {
+        "id": 5,
+        "profileImageUrl": "https://picsum.photos/seed/user5/200/200",
+        "username": "street_food_lover",
+        "postImageUrl": "https://picsum.photos/seed/thaifood/600/400",
+        "caption": "ร้านลับข้างทาง รสชาติระดับภัตตาคาร ต้องมาลอง! 🍜🌶️"
+    },
+    {
+        "id": 6,
+        "profileImageUrl": "https://picsum.photos/seed/user6/200/200",
+        "username": "music_producer_x",
+        "postImageUrl": "https://picsum.photos/seed/studio/600/400",
+        "caption": "กำลังทำบีทเพลงใหม่ สไตล์ Chill Trap รอฟังกันได้เลย 🎵🎧"
+    },
+    {
+        "id": 7,
+        "profileImageUrl": "https://picsum.photos/seed/user7/200/200",
+        "username": "doggo_happy",
+        "postImageUrl": "https://picsum.photos/seed/dog/600/400",
+        "caption": "พาน้องออกมาวิ่งเล่น ลิ้นห้อยเลยนะเจ้าอ้วน 🐶🎾"
+    },
+    {
+        "id": 8,
+        "profileImageUrl": "https://picsum.photos/seed/user8/200/200",
+        "username": "sneaker_head",
+        "postImageUrl": "https://picsum.photos/seed/shoes/600/400",
+        "caption": "ของมันต้องมี! คู่นี้ตามหามานาน ในที่สุดก็ได้ครอบครอง 👟✨"
+    },
+    {
+        "id": 9,
+        "profileImageUrl": "https://picsum.photos/seed/user9/200/200",
+        "username": "minimal_decor",
+        "postImageUrl": "https://picsum.photos/seed/room/600/400",
+        "caption": "จัดห้องใหม่สไตล์มินิมอล น่านั่งทำงานขึ้นเยอะเลย 🪑🏠"
+    },
+    {
+        "id": 10,
+        "profileImageUrl": "https://picsum.photos/seed/user10/200/200",
+        "username": "night_rider",
+        "postImageUrl": "https://picsum.photos/seed/road/600/400",
+        "caption": "ขับรถเล่นชมเมืองตอนกลางคืน ถนนโล่งๆ คือความสุข 🚗🌃"
+    }
+]
